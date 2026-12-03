@@ -1,4 +1,5 @@
 # LkBank
+> 📘 Repositório de estudo · parte do meu caderno: [github.com/k3vinrich4rd](https://github.com/k3vinrich4rd)
 
 LkBank é um projeto colaborativo desenvolvido por **dois estudantes**, Kevin Richard (Desenvolvedor Júnior) e Lucy (Desenvolvedora Júnior), como parte de sua jornada de aprendizado em programação. O projeto é escrito em **Java** e segue os princípios do paradigma de **Orientação a Objetos (OO)**.
 
@@ -61,3 +62,23 @@ direction TB
 ## 📎 Links Úteis
 
 - [Repositório no GitHub](https://github.com/k3vinrich4rd/lk-bank)
+
+## O que pratiquei aqui
+- Interface `ContaService` e implementação `ContaServiceImpl` (depósito, saque e transferência)
+- Exceção própria `SaldoInsuficienteException` e enum de mensagens
+- Teste da conta em `service/ContaTeste.java`
+
+## Stack
+- Java · projeto IntelliJ (sem Maven/Gradle)
+
+## Como rodar
+Sem build: abra a pasta no IntelliJ e rode `src/Application.java`.
+
+## Por onde começar a ler
+- [`src/service/ContaService.java`](src/service/ContaService.java) — contrato
+- [`src/service/ContaServiceImpl.java`](src/service/ContaServiceImpl.java) — implementação
+- [`src/Application.java`](src/Application.java) — exemplo executável
+
+## O que eu faria diferente hoje
+- Testes JUnit 5 para saque, depósito e transferência, e `BigDecimal` para dinheiro.
+- Maven e Java moderno com `record`.
